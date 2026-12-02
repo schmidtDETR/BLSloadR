@@ -39,7 +39,6 @@ Imports:
     tidyselect (>= 1.2),
     tigris (>= 2.0),
     zoo (>= 1.8)
-RoxygenNote: 7.3.3
 Suggests:
     ggplot2,
     gt,
@@ -53,6 +52,8 @@ Suggests:
     usethis
 VignetteBuilder: knitr
 URL: https://schmidtdetr.github.io/BLSloadR/
+BugReports: https://github.com/schmidtDETR/BLSloadR/issues
 Config/Needs/website: rmarkdown
 Config/testthat/edition: 3
 LazyData: true
+Config/roxygen2/version: 8.1.2
